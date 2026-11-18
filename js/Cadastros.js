@@ -747,13 +747,20 @@ else if (document.getElementById("nomeRestaurante")) {
   nome = document.getElementById("nomeRestaurante").value;
 }
 
+
+const localizacao = document.getElementById("localizacao")?.value.trim() || "";
+const nuit = document.getElementById("nuit")?.value.trim() || "";
+
 const novoUtilizador = {
-  nome: nome,
-  tipo: tipo,
-  email: email,
-  telefone: telefone,
-  senha: senha
+    nome: nome,
+    tipo: tipo,
+    email: email,
+    telefone: telefone,
+    localizacao: localizacao,
+    nuit: nuit,
+    senha: senha
 };
+
 
 utilizadores.push(novoUtilizador);
 

@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hotéis | MozTrip</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/hoteis.css">
+
+    <script src="../js/hoteis.js" defer></script>
+</head>
+
+<body>
+    <header class="cabecalho-hoteis">
+        <a href="../index.html" class="logo-moztrip">
+            <i class="fa-solid fa-earth-africa"></i>
+            Moz<span>Trip</span>
+        </a>
+
+        <nav>
+            <a href="../index.html">
+                <i class="fa-solid fa-house"></i> Início
+            </a>
+
+            <a href="hoteis.html" class="activo">
+                <i class="fa-solid fa-hotel"></i> Hotéis
+            </a>
+        </nav>
+    </header>
+
+    <main class="pagina-hoteis">
+        <section class="hero-hoteis">
+            <span class="etiqueta-hoteis">
+                <i class="fa-solid fa-bed"></i>
+                Alojamento em Moçambique
+            </span>
+
+            <h1>Encontre o seu próximo <span>hotel</span></h1>
+
+            <p>
+                Descubra hotéis para a sua próxima viagem
+                e encontre o lugar ideal para ficar.
+            </p>
+
+            <div class="pesquisa-hoteis">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="search"
+                    id="pesquisaHotel"
+                    placeholder="Pesquisar por nome ou localização..."
+                    aria-label="Pesquisar hotéis"
+                >
+            </div>
+        </section>
+
+        <section class="secao-lista-hoteis">
+            <div class="titulo-lista-hoteis">
+                <div>
+                    <h2>Hotéis disponíveis</h2>
+                    <p>Conheça os estabelecimentos registados no MozTrip.</p>
+                </div>
+
+                <span id="contadorHoteis" class="contador-hoteis">
+                    0 hotéis
+                </span>
+            </div>
+
+            <div id="listaHoteis" class="lista-hoteis">
+                <p class="estado-hoteis">A carregar hotéis...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-hoteis">
+        <p>© 2026 MozTrip — Descubra Moçambique.</p>
+    </footer>
+</body>
+</html>

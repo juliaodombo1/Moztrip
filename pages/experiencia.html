@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfil da Experiência | MozTrip</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/perfil-experiencia.css">
+
+    <script src="../js/perfil-experiencia.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho-experiencias">
+        <a href="../index.html" class="logo-moztrip">
+            <i class="fa-solid fa-earth-africa"></i>
+            Moz<span>Trip</span>
+        </a>
+
+        <nav>
+            <a href="../index.html">
+                <i class="fa-solid fa-house"></i> Início
+            </a>
+
+            <a href="experiencias.html" class="activo">
+                <i class="fa-solid fa-compass"></i> Experiências
+            </a>
+        </nav>
+    </header>
+
+    <main class="pagina-perfil-experiencia">
+
+        <!-- Introdução -->
+        <section class="hero-perfil-experiencia">
+            <span class="etiqueta-experiencia">
+                <i class="fa-solid fa-map-location-dot"></i>
+                Descubra Moçambique
+            </span>
+
+            <h1>Conheça esta <span>experiência</span></h1>
+
+            <p>
+                Explore os detalhes, faça a sua reserva e partilhe a sua opinião.
+            </p>
+
+            <a href="experiencias.html" class="btn-voltar">
+                <i class="fa-solid fa-arrow-left"></i>
+                Voltar às experiências
+            </a>
+        </section>
+
+        <!-- Detalhes da experiência -->
+        <section id="detalhesExperiencia" class="detalhes-experiencia">
+            <p>A carregar experiência...</p>
+        </section>
+
+        <!-- Reserva -->
+        <section id="secaoReserva" class="secao-reserva" hidden>
+
+            <div class="titulo-secao">
+                <h2>
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Reservar esta experiência
+                </h2>
+            </div>
+
+            <form id="formReserva">
+
+                <div class="campo">
+                    <label for="dataReserva">Data da experiência</label>
+                    <input type="date" id="dataReserva" required>
+                </div>
+
+                <div class="campo">
+                    <label for="participantesReserva">
+                        Número de participantes
+                    </label>
+
+                    <input
+                        type="number"
+                        id="participantesReserva"
+                        min="1"
+                        max="50"
+                        value="1"
+                        required
+                    >
+                </div>
+
+                <div class="resumo-preco">
+                    <span>Preço total estimado:</span>
+                    <strong id="precoTotal">A calcular</strong>
+                </div>
+
+                <button type="submit" class="btn-reservar">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Confirmar pedido de reserva
+                </button>
+
+                <p id="mensagemReserva" role="status"></p>
+
+            </form>
+        </section>
+
+        <!-- Avaliações -->
+        <section class="secao-avaliacoes">
+
+            <div class="titulo-secao">
+                <h2>
+                    <i class="fa-solid fa-star"></i>
+                    Avaliações e comentários
+                </h2>
+            </div>
+
+            <div class="resumo-avaliacoes">
+                <strong id="mediaAvaliacoes">0,0</strong>
+
+                <div>
+                    <div id="estrelasMedia" class="estrelas"></div>
+                    <p id="totalAvaliacoes">Ainda sem avaliações</p>
+                </div>
+            </div>
+
+            <form id="formAvaliacao">
+
+                <div class="campo">
+                    <label for="nomeAvaliador">O teu nome</label>
+
+                    <input
+                        type="text"
+                        id="nomeAvaliador"
+                        placeholder="Introduz o teu nome"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="estrelasAvaliacao">Classificação</label>
+
+                    <select id="estrelasAvaliacao" required>
+                        <option value="">Selecciona as estrelas</option>
+                        <option value="5">5 - Excelente</option>
+                        <option value="4">4 - Muito bom</option>
+                        <option value="3">3 - Bom</option>
+                        <option value="2">2 - Razoável</option>
+                        <option value="1">1 - Fraco</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="comentarioAvaliacao">Comentário</label>
+
+                    <textarea
+                        id="comentarioAvaliacao"
+                        rows="4"
+                        placeholder="Conta-nos como foi a experiência..."
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn-avaliar">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Publicar avaliação
+                </button>
+
+                <p id="mensagemAvaliacao" role="status"></p>
+
+            </form>
+
+            <div id="listaAvaliacoes" class="lista-avaliacoes"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape-experiencias">
+        <a href="../index.html" class="logo-rodape">
+            Moz<span>Trip</span>
+        </a>
+
+        <p>© 2026 MozTrip — Descubra Moçambique.</p>
+    </footer>
+
+</body>
+</html>

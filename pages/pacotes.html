@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pacotes Turísticos | MozTrip</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/pacotes.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- JavaScript -->
+    <script src="../js/pacotes.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="navbar">
+
+        <a href="../index.html" class="logo">
+            <i class="fa-solid fa-location-dot logo-icon"></i>
+
+            <div class="logo-text">
+                <h1>Moz<span>Trip</span></h1>
+                <span class="logo-sub">Descubra Moçambique</span>
+            </div>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="hoteis.html">Hotéis</a></li>
+                <li><a href="experiencias.html">Experiências</a></li>
+                <li><a href="pacotes.html" class="active">Pacotes</a></li>
+                <li><a href="aluguer-viaturas.html">Aluguer de Viaturas</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-side">
+
+            <div class="lang-select">
+                <img src="../imagens/Bandeira/BandeiraMocambique.png"
+                     alt="Moçambique"
+                     class="flag">
+                <span>MZN</span>
+            </div>
+
+            <a href="../index.html" class="voltar-inicio">
+                <i class="fa-solid fa-house"></i>
+                Início
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- APRESENTAÇÃO -->
+    <section class="pacotes-hero">
+
+        <div class="pacotes-hero-content">
+
+            <span class="pacotes-etiqueta">
+                <i class="fa-solid fa-suitcase-rolling"></i>
+                Descubra Moçambique
+            </span>
+
+            <h1>Encontre o pacote ideal para a sua viagem</h1>
+
+            <p>
+                Explore pacotes turísticos cuidadosamente preparados
+                para conhecer as maravilhas de Moçambique.
+                Escolha o destino e viva experiências inesquecíveis.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATÁLOGO -->
+    <main class="catalogo-pacotes">
+
+        <div class="catalogo-header">
+
+            <div>
+                <h2>Pacotes turísticos disponíveis</h2>
+                <p>
+                    Descubra ofertas de viagem para diferentes destinos
+                    e ocasiões.
+                </p>
+            </div>
+
+            <span id="contadorPacotes">
+                0 pacotes encontrados
+            </span>
+
+        </div>
+
+
+        <!-- FILTROS -->
+        <section class="filtros-pacotes">
+
+            <!-- PESQUISA -->
+            <div class="filtro-grupo">
+
+                <label for="pesquisaPacote">Pesquisar</label>
+
+                <div class="filtro-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="search"
+                        id="pesquisaPacote"
+                        placeholder="Destino ou nome do pacote">
+                </div>
+
+            </div>
+
+
+            <!-- DESTINO -->
+            <div class="filtro-grupo">
+
+                <label for="filtroDestino">Destino</label>
+
+                <select id="filtroDestino">
+                    <option value="">Todos os destinos</option>
+                    <option value="Maputo">Maputo</option>
+                    <option value="Inhambane">Inhambane</option>
+                    <option value="Vilankulo">Vilankulo</option>
+                    <option value="Bazaruto">Bazaruto</option>
+                    <option value="Tofo">Tofo</option>
+                    <option value="Gorongosa">Gorongosa</option>
+                    <option value="Ponta do Ouro">Ponta do Ouro</option>
+                    <option value="Outro">Outro destino</option>
+                </select>
+
+            </div>
+
+
+            <!-- CATEGORIA -->
+            <div class="filtro-grupo">
+
+                <label for="filtroCategoria">Categoria</label>
+
+                <select id="filtroCategoria">
+                    <option value="">Todas as categorias</option>
+                    <option value="Praia">Praia</option>
+                    <option value="Aventura">Aventura e Natureza</option>
+                    <option value="Cultural">Cultural</option>
+                    <option value="Romântico">Romântico</option>
+                    <option value="Familiar">Familiar</option>
+                    <option value="Safari">Safari</option>
+                    <option value="Outro">Outro</option>
+                </select>
+
+            </div>
+
+
+            <!-- DURAÇÃO -->
+            <div class="filtro-grupo">
+
+                <label for="filtroDuracao">Duração</label>
+
+                <select id="filtroDuracao">
+                    <option value="">Qualquer duração</option>
+                    <option value="1-2">1 a 2 dias</option>
+                    <option value="3-5">3 a 5 dias</option>
+                    <option value="6-10">6 a 10 dias</option>
+                    <option value="11+">Mais de 10 dias</option>
+                </select>
+
+            </div>
+
+
+            <!-- PREÇO -->
+            <div class="filtro-grupo">
+
+                <label for="filtroPreco">Preço máximo</label>
+
+                <select id="filtroPreco">
+                    <option value="">Qualquer preço</option>
+                    <option value="5000">Até 5.000 MT</option>
+                    <option value="10000">Até 10.000 MT</option>
+                    <option value="20000">Até 20.000 MT</option>
+                    <option value="30000">Até 30.000 MT</option>
+                    <option value="50000">Até 50.000 MT</option>
+                </select>
+
+            </div>
+
+        </section>
+
+
+        <!-- LISTA DE PACOTES -->
+        <section id="listaPacotes" class="lista-pacotes">
+
+            <!-- Os pacotes serão carregados pelo JavaScript -->
+
+        </section>
+
+
+        <!-- MENSAGEM SEM RESULTADOS -->
+        <div id="semPacotes" class="sem-pacotes" hidden>
+
+            <i class="fa-solid fa-suitcase-rolling"></i>
+
+            <h3>Nenhum pacote encontrado</h3>
+
+            <p>
+                Não encontrámos pacotes com os critérios seleccionados.
+                Experimenta alterar os filtros.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-pacotes">
+
+        <p>
+            © 2026 MozTrip - Descubra Moçambique.
+            Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+</body>
+</html>

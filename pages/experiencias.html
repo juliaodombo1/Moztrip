@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Experiências | MozTrip</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/perfil-experiencias.css">
+
+    <script src="../js/Experiencias.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho-experiencias">
+
+        <a href="../index.html" class="logo-moztrip">
+            <i class="fa-solid fa-earth-africa"></i>
+            Moz<span>Trip</span>
+        </a>
+
+        <nav>
+            <a href="../index.html">
+                <i class="fa-solid fa-house"></i>
+                Início
+            </a>
+
+            <a href="experiencias.html" class="activo">
+                <i class="fa-solid fa-compass"></i>
+                Experiências
+            </a>
+        </nav>
+
+    </header>
+
+
+    <!-- APRESENTAÇÃO -->
+    <section class="experiencias-hero">
+
+        <div class="experiencias-hero-content">
+
+            <span class="experiencias-etiqueta">
+                <i class="fa-solid fa-map-location-dot"></i>
+                DESCUBRA MOÇAMBIQUE
+            </span>
+
+            <h1>
+                Viva e partilhe
+                <span>experiências únicas</span>
+            </h1>
+
+            <p>
+                Descubra lugares incríveis, conheça novas culturas
+                e partilhe os melhores momentos das suas viagens
+                por Moçambique.
+            </p>
+
+            <a href="#publicarExperiencia" class="btn-hero">
+                <i class="fa-solid fa-plus"></i>
+                Partilhar experiência
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <main>
+
+        <!-- PUBLICAR EXPERIÊNCIA -->
+        <section class="publicar-section" id="publicarExperiencia">
+
+            <div class="publicar-container">
+
+                <div class="publicar-intro">
+                    <span class="pequena-etiqueta">
+                        PARTILHE OS SEUS MOMENTOS
+                    </span>
+
+                    <h2>Conte-nos a sua experiência</h2>
+
+                    <p>
+                        Mostre aos outros viajantes os lugares que visitou
+                        e as experiências que viveu.
+                    </p>
+                </div>
+
+
+                <div class="publicar-card">
+
+                    <h3>
+                        <i class="fa-solid fa-pen-to-square"></i>
+                        Nova publicação
+                    </h3>
+
+                    <form id="formExperiencia">
+
+                        
+<div class="campo">
+    <label for="localizacaoExperiencia">Localização</label>
+    <input
+        type="text"
+        id="localizacaoExperiencia"
+        placeholder="Ex.: Praia do Tofo, Inhambane"
+        required
+    >
+</div>
+
+<div class="campo">
+    <label for="precoExperiencia">Preço (MZN)</label>
+    <input
+        type="number"
+        id="precoExperiencia"
+        min="0"
+        step="0.01"
+        placeholder="Ex.: 1500"
+        required
+    >
+</div>
+
+<div class="campo">
+    <label for="duracaoExperiencia">Duração</label>
+    <input
+        type="text"
+        id="duracaoExperiencia"
+        placeholder="Ex.: 2 horas"
+        required
+    >
+</div>
+
+
+
+                        <div class="campo">
+                            <label for="descricaoExperiencia">
+                                Descrição
+                            </label>
+
+                            <textarea
+                                id="descricaoExperiencia"
+                                rows="5"
+                                placeholder="Descreva os momentos que viveu..."
+                                required
+                            ></textarea>
+                        </div>
+
+
+                        <div class="campo">
+                            <label for="imagemExperiencia">
+                                Fotografia da experiência
+                            </label>
+
+                            <input
+                                type="file"
+                                id="imagemExperiencia"
+                                accept="image/*"
+                                required
+                            >
+
+                            <small>
+                                Seleccione uma fotografia que represente
+                                a sua experiência.
+                            </small>
+                        </div>
+
+
+                        <!-- PRÉ-VISUALIZAÇÃO -->
+                        <div id="previewImagem" class="preview-imagem"></div>
+
+
+                        <button type="submit" class="btn-publicar">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            Publicar experiência
+                        </button>
+
+                        <p id="mensagemExperiencia" role="status"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATÁLOGO DE EXPERIÊNCIAS -->
+        <section class="catalogo-experiencias">
+
+            <div class="catalogo-header">
+
+                <div>
+                    <span class="pequena-etiqueta">
+                        INSPIRAÇÃO PARA VIAJAR
+                    </span>
+
+                    <h2>Experiências dos viajantes</h2>
+
+                    <p>
+                        Explore os momentos partilhados pela nossa comunidade.
+                    </p>
+                </div>
+
+                <span id="contadorExperiencias">
+                    Experiências publicadas
+                </span>
+
+            </div>
+
+
+            <!-- GRELHA DAS PUBLICAÇÕES -->
+            <div id="feedExperiencias" class="feed-grid">
+
+                <div class="feed-vazio">
+                    <i class="fa-solid fa-images"></i>
+
+                    <h3>Ainda não existem experiências</h3>
+
+                    <p>
+                        Sê o primeiro a partilhar uma experiência
+                        com a comunidade MozTrip!
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Mantido para compatibilidade com código que utilize este ID -->
+            <div id="listaExperiencias" hidden></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-experiencias">
+
+        <a href="../index.html" class="logo-rodape">
+            Moz<span>Trip</span>
+        </a>
+
+        <p>
+            © 2026 MozTrip — Descubra Moçambique.
+        </p>
+
+    </footer>
+
+</body>
+</html>

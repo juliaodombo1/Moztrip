@@ -921,3 +921,241 @@ a {
     transform: translateY(-2px);
 }
 
+
+
+
+/* Modal de cadastro de quarto */
+.modal-quarto {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    padding: 24px;
+    background: rgba(1, 21, 36, 0.72);
+    overflow-y: auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-quarto.aberto {
+    display: flex;
+}
+
+body.modal-aberto {
+    overflow: hidden;
+}
+
+.modal-quarto-conteudo {
+    width: 100%;
+    max-width: 850px;
+    max-height: 92vh;
+    overflow-y: auto;
+    background: #fff;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .25);
+}
+
+.modal-quarto-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.modal-quarto-cabecalho h2 {
+    margin: 0 0 8px;
+    color: #0B2545;
+}
+
+.modal-quarto-cabecalho p {
+    margin: 0;
+    color: #6C757D;
+}
+
+.fechar-modal-quarto {
+    border: 0;
+    background: #F1F3F5;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.form-quarto-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.campo-quarto {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.campo-largo {
+    grid-column: 1 / -1;
+}
+
+.campo-quarto > label {
+    font-weight: 600;
+    color: #243447;
+}
+
+.campo-quarto input:not([type="checkbox"]):not([type="file"]),
+.campo-quarto select,
+.campo-quarto textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #D7DEE5;
+    border-radius: 9px;
+    padding: 12px;
+    font: inherit;
+    background: #fff;
+}
+
+.campo-quarto input:focus,
+.campo-quarto select:focus,
+.campo-quarto textarea:focus {
+    outline: 2px solid #B8E7D5;
+    border-color: #0D9488;
+}
+
+.campo-quarto small {
+    color: #6C757D;
+}
+
+.comodidades-quarto {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.comodidades-quarto label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #334155;
+}
+
+.preview-quarto {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.preview-quarto img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.acoes-form-quarto {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn-cancelar-quarto,
+.btn-guardar-quarto,
+.btn-apagar-quarto {
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-cancelar-quarto {
+    background: #F1F3F5;
+    color: #334155;
+}
+
+.btn-guardar-quarto {
+    background: #0D9488;
+    color: #fff;
+}
+
+#mensagemQuarto {
+    color: #B42318;
+    overflow-wrap: anywhere;
+}
+
+.quartos-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 22px;
+    margin-top: 20px;
+}
+
+.quarto-card {
+    overflow: hidden;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.quarto-card-imagem {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: #F1F3F5;
+}
+
+.quarto-card-conteudo {
+    padding: 18px;
+}
+
+.quarto-card-conteudo h3 {
+    margin: 0 0 10px;
+    color: #0B2545;
+}
+
+.quarto-card-conteudo p {
+    color: #64748B;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.quarto-card-conteudo strong {
+    color: #0D9488;
+    font-size: 17px;
+}
+
+.btn-apagar-quarto {
+    margin-top: 10px;
+    background: #FEE2E2;
+    color: #B42318;
+}
+
+@media (max-width: 600px) {
+    .modal-quarto {
+        padding: 10px;
+    }
+
+    .modal-quarto-conteudo {
+        padding: 18px;
+        max-height: 96vh;
+    }
+
+    .form-quarto-grid,
+    .comodidades-quarto {
+        grid-template-columns: 1fr;
+    }
+
+    .acoes-form-quarto {
+        flex-direction: column-reverse;
+    }
+
+    .acoes-form-quarto button {
+        width: 100%;
+    }
+}

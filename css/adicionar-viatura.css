@@ -1,0 +1,266 @@
+
+:root {
+    --azul-escuro: #011524;
+    --azul: #0B2545;
+    --verde: #00ff66;
+    --texto: #263445;
+    --cinza: #64748b;
+    --fundo: #f4f7fb;
+    --raio: 12px;
+    --sombra: 0 5px 20px rgba(11, 37, 69, .08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+/* Cabeçalho */
+
+.cadastro-header {
+    background: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--sombra);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--azul-escuro);
+    text-decoration: none;
+}
+
+.logo i {
+    color: #00a94f;
+}
+
+.logo span,
+.rodape span {
+    color: #00b957;
+}
+
+.voltar {
+    color: var(--azul);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.voltar:hover {
+    color: #00a94f;
+}
+
+/* Container */
+
+.cadastro-container {
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.cadastro-titulo {
+    margin-bottom: 30px;
+}
+
+.subtitulo {
+    color: #00a94f;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.cadastro-titulo h1 {
+    color: var(--azul-escuro);
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.cadastro-titulo p {
+    color: var(--cinza);
+    font-size: 14px;
+}
+
+/* Formulário */
+
+#formViatura {
+    background: white;
+    padding: 30px;
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+}
+
+.form-section {
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e8edf3;
+}
+
+.form-section h2 {
+    font-size: 19px;
+    color: var(--azul-escuro);
+    margin-bottom: 22px;
+}
+
+.form-section h2 i {
+    color: #00a94f;
+    margin-right: 8px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.campo label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--azul);
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce3ec;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--texto);
+    background: white;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #00b957;
+    box-shadow: 0 0 0 3px rgba(0, 185, 87, .1);
+}
+
+.campo small {
+    color: var(--cinza);
+    font-size: 12px;
+}
+
+/* Pré-visualização */
+
+.preview-imagem {
+    min-height: 190px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--cinza);
+    overflow: hidden;
+}
+
+.preview-imagem > i {
+    font-size: 35px;
+    color: #94a3b8;
+}
+
+.preview-imagem img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+}
+
+/* Botão */
+
+.btn-guardar {
+    width: 100%;
+    padding: 15px;
+    background: var(--azul-escuro);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-guardar:hover {
+    background: #00a94f;
+}
+
+#mensagemViatura {
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Rodapé */
+
+.rodape {
+    text-align: center;
+    padding: 25px;
+    background: white;
+    color: var(--cinza);
+    font-size: 13px;
+}
+
+.rodape a {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: var(--azul-escuro);
+    font-size: 20px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+/* Responsividade */
+
+@media (max-width: 650px) {
+
+    .cadastro-header {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .voltar {
+        font-size: 12px;
+    }
+
+    .cadastro-container {
+        margin: 30px auto;
+    }
+
+    .cadastro-titulo h1 {
+        font-size: 25px;
+    }
+
+    #formViatura {
+        padding: 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}

@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aluguer de Viaturas | MozTrip</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/aluguer-viaturas.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- JavaScript -->
+    <script src="../js/aluguer-viaturas.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="navbar">
+
+        <a href="../index.html" class="logo">
+            <i class="fa-solid fa-location-dot logo-icon"></i>
+
+            <div class="logo-text">
+                <h1>Moz<span>Trip</span></h1>
+                <span class="logo-sub">Descubra Moçambique</span>
+            </div>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="hoteis.html">Hotéis</a></li>
+                <li><a href="experiencias.html">Experiências</a></li>
+                <li><a href="pacotes.html">Pacotes</a></li>
+                <li><a href="aluguer-viaturas.html" class="active">Aluguer de Viaturas</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-side">
+            <div class="lang-select">
+                <img src="../imagens/Bandeira/BandeiraMocambique.png"
+                     alt="Moçambique" class="flag">
+                <span>MZN</span>
+            </div>
+
+            <a href="../index.html" class="voltar-inicio">
+                <i class="fa-solid fa-house"></i> Início
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- APRESENTAÇÃO -->
+    <section class="aluguer-hero">
+
+        <div class="aluguer-hero-content">
+            <span class="aluguer-etiqueta">
+                <i class="fa-solid fa-car-side"></i>
+                Mobilidade em Moçambique
+            </span>
+
+            <h1>Encontre a viatura ideal para a sua viagem</h1>
+
+            <p>
+                Explore viaturas disponíveis para aluguer em Moçambique.
+                Escolha o veículo que combina com a sua viagem.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- CATÁLOGO -->
+    <main class="catalogo-viaturas">
+
+        <div class="catalogo-header">
+            <div>
+                <h2>Viaturas disponíveis</h2>
+                <p>Encontre a melhor opção para a sua viagem.</p>
+            </div>
+
+            <span id="contadorViaturas">0 viaturas encontradas</span>
+        </div>
+
+
+        <!-- FILTROS -->
+        <section class="filtros-viaturas">
+
+            <div class="filtro-grupo">
+                <label for="pesquisaViatura">Pesquisar</label>
+
+                <div class="filtro-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search"
+                           id="pesquisaViatura"
+                           placeholder="Marca, modelo ou localização">
+                </div>
+            </div>
+
+
+            <div class="filtro-grupo">
+                <label for="filtroTipo">Tipo de viatura</label>
+
+                <select id="filtroTipo">
+                    <option value="">Todos os tipos</option>
+                    <option value="Sedan">Sedan</option>
+                    <option value="SUV">SUV</option>
+                    <option value="Carrinha">Carrinha</option>
+                    <option value="Pickup">Pickup</option>
+                    <option value="Minibus">Minibus</option>
+                    <option value="Minivan">Minivan</option>
+                    <option value="Compacto">Compacto</option>
+                    <option value="Outro">Outro</option>
+                </select>
+            </div>
+
+
+            <div class="filtro-grupo">
+                <label for="filtroTransmissao">Transmissão</label>
+
+                <select id="filtroTransmissao">
+                    <option value="">Todas</option>
+                    <option value="Automática">Automática</option>
+                    <option value="Manual">Manual</option>
+                </select>
+            </div>
+
+
+            <div class="filtro-grupo">
+                <label for="filtroPreco">Preço máximo diário</label>
+
+                <select id="filtroPreco">
+                    <option value="">Qualquer preço</option>
+                    <option value="2000">Até 2.000 MT</option>
+                    <option value="3000">Até 3.000 MT</option>
+                    <option value="5000">Até 5.000 MT</option>
+                    <option value="10000">Até 10.000 MT</option>
+                </select>
+            </div>
+
+        </section>
+
+
+        <!-- LISTA DE VIATURAS -->
+        <section id="listaViaturas" class="lista-viaturas">
+
+            <!-- As viaturas serão carregadas pelo JavaScript -->
+
+        </section>
+
+
+        <!-- MENSAGEM SEM RESULTADOS -->
+        <div id="semViaturas" class="sem-viaturas" hidden>
+            <i class="fa-solid fa-car-side"></i>
+            <h3>Nenhuma viatura encontrada</h3>
+            <p>
+                Não encontrámos viaturas com os critérios seleccionados.
+                Tenta alterar os filtros.
+            </p>
+        </div>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-aluguer">
+        <p>
+            © 2026 MozTrip - Descubra Moçambique.
+            Todos os direitos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>

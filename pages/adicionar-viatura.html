@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adicionar Viatura | MozTrip</title>
+
+    <link rel="stylesheet" href="../css/adicionar-viatura.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="../js/viaturas.js" defer></script>
+</head>
+
+<body>
+
+    <header class="cadastro-header">
+        <a href="../index.html" class="logo">
+            <i class="fa-solid fa-location-dot"></i>
+            Moz<span>Trip</span>
+        </a>
+
+        <a href="../paineis/rentacar.html" class="voltar">
+            <i class="fa-solid fa-arrow-left"></i>
+            Voltar ao painel
+        </a>
+    </header>
+
+    <main class="cadastro-container">
+
+        <div class="cadastro-titulo">
+            <span class="subtitulo">PAINEL RENT A CAR</span>
+            <h1>Adicionar viatura</h1>
+            <p>
+                Disponibilize uma nova viatura para aluguer
+                na plataforma MozTrip.
+            </p>
+        </div>
+
+        <form id="formViatura">
+
+            <!-- Fotografia -->
+            <section class="form-section">
+
+                <h2>
+                    <i class="fa-solid fa-camera"></i>
+                    Fotografia da viatura
+                </h2>
+
+                <div class="campo">
+                    <label for="imagemViatura">
+                        Fotografia principal
+                    </label>
+
+                    <input
+                        type="file"
+                        id="imagemViatura"
+                        accept="image/*"
+                        required
+                    >
+
+                    <small>
+                        Seleccione uma fotografia nítida da viatura.
+                        Tamanho máximo: 2 MB.
+                    </small>
+
+                    <div id="previewImagem" class="preview-imagem">
+                        <i class="fa-solid fa-car"></i>
+                        <p>Pré-visualização da fotografia</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Identificação -->
+            <section class="form-section">
+
+                <h2>
+                    <i class="fa-solid fa-car"></i>
+                    Identificação da viatura
+                </h2>
+
+                <div class="form-grid">
+
+                    <div class="campo">
+                        <label for="marcaViatura">Marca</label>
+                        <input
+                            type="text"
+                            id="marcaViatura"
+                            placeholder="Ex.: Toyota"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="modeloViatura">Modelo</label>
+                        <input
+                            type="text"
+                            id="modeloViatura"
+                            placeholder="Ex.: Corolla"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="anoViatura">Ano de fabrico</label>
+                        <input
+                            type="number"
+                            id="anoViatura"
+                            min="1980"
+                            max="2035"
+                            placeholder="Ex.: 2022"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="matriculaViatura">Matrícula</label>
+                        <input
+                            type="text"
+                            id="matriculaViatura"
+                            placeholder="Ex.: ABC-123-MP"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="tipoViatura">Tipo de viatura</label>
+                        <select id="tipoViatura" required>
+                            <option value="">Seleccionar tipo</option>
+                            <option value="Sedan">Sedan</option>
+                            <option value="SUV">SUV</option>
+                            <option value="Carrinha">Carrinha</option>
+                            <option value="Pickup">Pickup</option>
+                            <option value="Minibus">Minibus</option>
+                            <option value="Minivan">Minivan</option>
+                            <option value="Compacto">Compacto</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="lugaresViatura">Número de lugares</label>
+                        <input
+                            type="number"
+                            id="lugaresViatura"
+                            min="1"
+                            max="50"
+                            placeholder="Ex.: 5"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Características -->
+            <section class="form-section">
+
+                <h2>
+                    <i class="fa-solid fa-gears"></i>
+                    Características
+                </h2>
+
+                <div class="form-grid">
+
+                    <div class="campo">
+                        <label for="transmissaoViatura">Transmissão</label>
+                        <select id="transmissaoViatura" required>
+                            <option value="">Seleccionar</option>
+                            <option value="Automática">Automática</option>
+                            <option value="Manual">Manual</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="combustivelViatura">Combustível</label>
+                        <select id="combustivelViatura" required>
+                            <option value="">Seleccionar</option>
+                            <option value="Gasolina">Gasolina</option>
+                            <option value="Gasóleo">Gasóleo</option>
+                            <option value="Híbrido">Híbrido</option>
+                            <option value="Eléctrico">Eléctrico</option>
+                            <option value="Gás">Gás</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="arCondicionado">Ar condicionado</label>
+                        <select id="arCondicionado" required>
+                            <option value="">Seleccionar</option>
+                            <option value="Sim">Sim</option>
+                            <option value="Não">Não</option>
+                        </select>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Aluguer -->
+            <section class="form-section">
+
+                <h2>
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                    Informações de aluguer
+                </h2>
+
+                <div class="form-grid">
+
+                    <div class="campo">
+                        <label for="precoViatura">
+                            Preço por dia (MT)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="precoViatura"
+                            min="1"
+                            step="0.01"
+                            placeholder="Ex.: 3500"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="localizacaoViatura">
+                            Localização da viatura
+                        </label>
+
+                        <input
+                            type="text"
+                            id="localizacaoViatura"
+                            placeholder="Ex.: Maputo"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="campo">
+                    <label for="descricaoViatura">Descrição</label>
+
+                    <textarea
+                        id="descricaoViatura"
+                        rows="5"
+                        maxlength="1000"
+                        placeholder="Descreva as condições e características da viatura..."
+                        required
+                    ></textarea>
+                </div>
+
+            </section>
+
+            <div id="mensagemViatura" role="status"></div>
+
+            <button type="submit" class="btn-guardar">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                Publicar viatura
+            </button>
+
+        </form>
+
+    </main>
+
+    <footer class="rodape">
+        <a href="../index.html">Moz<span>Trip</span></a>
+        <p>Descubra Moçambique. Viva a experiência.</p>
+    </footer>
+
+</body>
+</html>

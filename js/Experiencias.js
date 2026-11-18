@@ -158,11 +158,35 @@ function inicializarFormularioExperiencia() {
             .getElementById("descricaoExperiencia")
             .value.trim();
 
-        if (!titulo || !descricao || !imagemSelecionada) {
-            mensagem.textContent =
-                "Preenche o título, a descrição e selecciona uma fotografia.";
-            return;
-        }
+            
+const localizacao = document
+    .getElementById("localizacaoExperiencia")
+    .value.trim();
+
+const preco = Number(
+    document.getElementById("precoExperiencia").value
+);
+
+const duracao = document
+    .getElementById("duracaoExperiencia")
+    .value.trim();
+
+
+        
+if (
+    !titulo ||
+    !descricao ||
+    !localizacao ||
+    !duracao ||
+    !Number.isFinite(preco) ||
+    preco < 0 ||
+    !imagemSelecionada
+) {
+    mensagem.textContent =
+        "Preenche todos os campos e selecciona uma fotografia válida.";
+    return;
+}
+
 
         // Usar a conta autenticada, se existir
         let utilizador = {};
@@ -177,6 +201,9 @@ function inicializarFormularioExperiencia() {
 
 const novaExperiencia = {
     id: Date.now(),
+localizacao: localizacao,
+preco: preco,
+duracao: duracao,
 
     autor: utilizador.nome || utilizador.email || "Viajante MozTrip",
 
@@ -185,10 +212,12 @@ const novaExperiencia = {
     autorEmail: utilizador.email || "",
 
     titulo: titulo,
-    descricao: descricao,
-    imagem: imagemSelecionada,
-
-    data: new Date().toLocaleDateString("pt-PT")
+descricao: descricao,
+imagem: imagemSelecionada,
+localizacao: localizacao,
+preco: preco,
+duracao: duracao,
+data: new Date().toLocaleDateString("pt-PT")
 };
 
 console.log(

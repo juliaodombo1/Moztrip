@@ -1,0 +1,454 @@
+
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+============================== */
+
+:root {
+    --azul: #011524;
+    --verde: #008f45;
+    --verde-claro: #dcfce7;
+    --fundo: #f8fafc;
+    --texto: #334155;
+    --texto-secundario: #64748b;
+    --borda: #e2e8f0;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==============================
+   CABEÇALHO
+============================== */
+
+.cabecalho-experiencias {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: var(--azul);
+    color: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+
+.logo-moztrip {
+    font-size: 26px;
+    font-weight: 700;
+    color: white;
+}
+
+.logo-moztrip i,
+.logo-moztrip span {
+    color: #00ff66;
+}
+
+.cabecalho-experiencias nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.cabecalho-experiencias nav a {
+    color: #cbd5e1;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.cabecalho-experiencias nav a:hover,
+.cabecalho-experiencias nav a.activo {
+    color: #00ff66;
+}
+
+/* ==============================
+   CONTEÚDO PRINCIPAL
+============================== */
+
+.pagina-perfil-experiencia {
+    width: 100%;
+    padding-bottom: 60px;
+}
+
+/* ==============================
+   APRESENTAÇÃO
+============================== */
+
+.hero-perfil-experiencia {
+    min-height: 320px;
+    padding: 65px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(1, 21, 36, .96),
+            rgba(1, 21, 36, .65)
+        ),
+        url("../imagens/destinos/vilanculos.jpg") center/cover no-repeat;
+
+    color: white;
+}
+
+.etiqueta-experiencia {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #00ff66;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero-perfil-experiencia h1 {
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero-perfil-experiencia h1 span {
+    color: #00ff66;
+}
+
+.hero-perfil-experiencia p {
+    color: #e0e8ed;
+    font-size: 16px;
+    margin-bottom: 22px;
+}
+
+.btn-voltar {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 18px;
+    background: #00ff66;
+    color: var(--azul);
+    border-radius: 8px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn-voltar:hover {
+    background: #00cc55;
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   DETALHES DA EXPERIÊNCIA
+============================== */
+
+.detalhes-experiencia {
+    width: min(1100px, 90%);
+    margin: 40px auto;
+    padding: 28px;
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.06);
+}
+
+.detalhes-experiencia h1,
+.detalhes-experiencia h2,
+.detalhes-experiencia h3 {
+    color: var(--azul);
+    margin-bottom: 12px;
+}
+
+.detalhes-experiencia p {
+    color: var(--texto-secundario);
+    margin-bottom: 12px;
+}
+
+.detalhes-experiencia img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* ==============================
+   RESERVAS E AVALIAÇÕES
+============================== */
+
+.secao-reserva,
+.secao-avaliacoes {
+    width: min(1100px, 90%);
+    margin: 30px auto;
+    padding: 28px;
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.06);
+}
+
+.titulo-secao {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.titulo-secao h2 {
+    color: var(--azul);
+    font-size: 23px;
+}
+
+.titulo-secao i {
+    color: var(--verde);
+    margin-right: 8px;
+}
+
+/* ==============================
+   FORMULÁRIOS
+============================== */
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dbe2e8;
+    border-radius: 8px;
+    background: white;
+    color: var(--texto);
+    font: inherit;
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #00a94f;
+    box-shadow: 0 0 0 3px rgba(0,169,79,.08);
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+/* ==============================
+   PREÇO DA RESERVA
+============================== */
+
+.resumo-preco {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    margin: 20px 0;
+    background: #f8fafc;
+    border-radius: 9px;
+}
+
+.resumo-preco span {
+    color: var(--texto-secundario);
+}
+
+.resumo-preco strong {
+    color: var(--verde);
+    font-size: 21px;
+}
+
+/* ==============================
+   BOTÕES
+============================== */
+
+.btn-reservar,
+.btn-avaliar {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    background: var(--azul);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-reservar:hover,
+.btn-avaliar:hover {
+    background: var(--verde);
+    transform: translateY(-2px);
+}
+
+#mensagemReserva,
+#mensagemAvaliacao {
+    margin-top: 12px;
+    color: var(--verde);
+    font-size: 14px;
+}
+
+/* ==============================
+   RESUMO DAS AVALIAÇÕES
+============================== */
+
+.resumo-avaliacoes {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+#mediaAvaliacoes {
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--azul);
+}
+
+.estrelas {
+    color: #f59e0b;
+    font-size: 19px;
+}
+
+#totalAvaliacoes {
+    color: var(--texto-secundario);
+    font-size: 13px;
+}
+
+/* ==============================
+   LISTA DE AVALIAÇÕES
+============================== */
+
+.lista-avaliacoes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.lista-avaliacoes > div {
+    padding: 18px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    background: #fff;
+}
+
+.lista-avaliacoes h3 {
+    color: var(--azul);
+    font-size: 16px;
+}
+
+.lista-avaliacoes p {
+    color: var(--texto-secundario);
+    margin-top: 8px;
+}
+
+/* ==============================
+   RODAPÉ
+============================== */
+
+.rodape-experiencias {
+    padding: 25px;
+    text-align: center;
+    background: var(--azul);
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+.logo-rodape {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo-rodape span {
+    color: #00ff66;
+}
+
+/* ==============================
+   RESPONSIVIDADE
+============================== */
+
+@media (max-width: 750px) {
+    .cabecalho-experiencias {
+        padding: 18px 5%;
+    }
+
+    .cabecalho-experiencias nav {
+        gap: 12px;
+    }
+
+    .hero-perfil-experiencia {
+        padding: 55px 6%;
+    }
+
+    .lista-avaliacoes {
+        grid-template-columns: 1fr;
+    }
+
+    .detalhes-experiencia,
+    .secao-reserva,
+    .secao-avaliacoes {
+        width: 92%;
+        padding: 22px;
+    }
+}
+
+@media (max-width: 500px) {
+    .cabecalho-experiencias {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cabecalho-experiencias nav {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-perfil-experiencia {
+        min-height: 280px;
+        padding: 40px 5%;
+    }
+
+    .resumo-preco {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .btn-reservar,
+    .btn-avaliar {
+        width: 100%;
+    }
+
+    .titulo-secao h2 {
+        font-size: 19px;
+    }
+}

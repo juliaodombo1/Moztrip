@@ -1,0 +1,109 @@
+
+/* Grelha comum dos cartões */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+/* Cartão com o mesmo formato dos destinos */
+.card-moztrip {
+    position: relative;
+    min-width: 0;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: var(--raio, 18px);
+    box-shadow: 0 6px 18px rgba(11, 37, 69, .1);
+    background: #fff;
+    cursor: pointer;
+}
+
+/* Fotografia */
+.card-moztrip > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .35s;
+}
+
+.card-moztrip:hover > img {
+    transform: scale(1.06);
+}
+
+/* Gradiente e informações */
+.card-moztrip-info {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 16px;
+    color: white;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, .82),
+        rgba(0, 0, 0, 0)
+    );
+}
+
+.card-moztrip-info h3 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 6px;
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.card-moztrip-info p {
+    margin-top: 6px;
+    color: rgba(255, 255, 255, .9);
+    font-size: 12.5px;
+    line-height: 1.4;
+}
+
+.card-moztrip-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    font-size: 12.5px;
+    color: rgba(255, 255, 255, .9);
+}
+
+/* Ajuste para ecrãs mais pequenos */
+@media (max-width: 1100px) {
+    .cards-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+    .cards-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .card-moztrip-info {
+        padding: 10px;
+    }
+
+    .card-moztrip-info h3 {
+        font-size: 14px;
+    }
+
+    .card-moztrip-info p,
+    .card-moztrip-meta {
+        font-size: 11px;
+    }
+}

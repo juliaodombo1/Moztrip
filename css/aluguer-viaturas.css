@@ -1,0 +1,341 @@
+
+/* ==============================
+   APRESENTAÇÃO
+============================== */
+
+.aluguer-hero {
+    min-height: 320px;
+    padding: 75px 8%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(1, 21, 36, .96), rgba(1, 21, 36, .65)),
+        url("../imagens/destinos/vilanculos.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.aluguer-hero-content {
+    max-width: 680px;
+}
+
+.aluguer-etiqueta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #00ff66;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.aluguer-hero h1 {
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.aluguer-hero p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #e0e8ed;
+}
+
+
+/* ==============================
+   CATÁLOGO
+============================== */
+
+.catalogo-viaturas {
+    padding: 55px 6%;
+    min-height: 450px;
+}
+
+.catalogo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.catalogo-header h2 {
+    color: #011524;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.catalogo-header p {
+    color: #64748b;
+}
+
+#contadorViaturas {
+    color: #008f45;
+    font-weight: 600;
+}
+
+
+/* ==============================
+   FILTROS
+============================== */
+
+.filtros-viaturas {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 15px;
+    background: #f8fafc;
+    padding: 22px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+}
+
+.filtro-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.filtro-grupo label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.filtro-grupo input,
+.filtro-grupo select {
+    width: 100%;
+    height: 46px;
+    border: 1px solid #dbe2e8;
+    border-radius: 8px;
+    padding: 0 12px;
+    background: white;
+    outline: none;
+    color: #334155;
+}
+
+.filtro-grupo input:focus,
+.filtro-grupo select:focus {
+    border-color: #00a94f;
+}
+
+.filtro-input {
+    position: relative;
+}
+
+.filtro-input i {
+    position: absolute;
+    left: 13px;
+    top: 16px;
+    color: #64748b;
+}
+
+.filtro-input input {
+    padding-left: 38px;
+}
+
+
+/* ==============================
+   GRELHA DE VIATURAS
+============================== */
+
+.lista-viaturas {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.viatura-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, .08);
+    transition: transform .3s, box-shadow .3s;
+    border: 1px solid #edf0f2;
+}
+
+.viatura-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .13);
+}
+
+.viatura-imagem {
+    height: 190px;
+    position: relative;
+    overflow: hidden;
+    background: #e2e8f0;
+}
+
+.viatura-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s;
+}
+
+.viatura-card:hover .viatura-imagem img {
+    transform: scale(1.06);
+}
+
+.viatura-estado {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #dcfce7;
+    color: #15803d;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.viatura-conteudo {
+    padding: 17px;
+}
+
+.viatura-conteudo h3 {
+    font-size: 18px;
+    color: #011524;
+    margin-bottom: 8px;
+}
+
+.viatura-empresa {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.viatura-caracteristicas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 0;
+    border-top: 1px solid #edf0f2;
+    border-bottom: 1px solid #edf0f2;
+}
+
+.viatura-caracteristicas span {
+    font-size: 12px;
+    color: #475569;
+}
+
+.viatura-caracteristicas i {
+    color: #008f45;
+    margin-right: 4px;
+}
+
+.viatura-localizacao {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 12px;
+}
+
+.viatura-preco {
+    margin-top: 15px;
+    color: #011524;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.viatura-preco small {
+    font-size: 12px;
+    font-weight: 400;
+    color: #64748b;
+}
+
+.btn-ver-viatura {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    padding: 11px;
+    border-radius: 8px;
+    background: #011524;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background .3s;
+}
+
+.btn-ver-viatura:hover {
+    background: #008f45;
+}
+
+
+/* ==============================
+   SEM RESULTADOS
+============================== */
+
+.sem-viaturas {
+    text-align: center;
+    padding: 60px 20px;
+    color: #64748b;
+}
+
+.sem-viaturas[hidden] {
+    display: none;
+}
+
+.sem-viaturas i {
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #94a3b8;
+}
+
+.sem-viaturas h3 {
+    color: #011524;
+    margin-bottom: 10px;
+}
+
+
+/* ==============================
+   RODAPÉ
+============================== */
+
+.rodape-aluguer {
+    padding: 25px;
+    text-align: center;
+    background: #011524;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   RESPONSIVIDADE
+============================== */
+
+@media (max-width: 1100px) {
+    .lista-viaturas {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .filtros-viaturas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 750px) {
+    .lista-viaturas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .aluguer-hero {
+        padding: 55px 6%;
+    }
+
+    .catalogo-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 500px) {
+    .lista-viaturas {
+        grid-template-columns: 1fr;
+    }
+
+    .filtros-viaturas {
+        grid-template-columns: 1fr;
+    }
+
+    .catalogo-viaturas {
+        padding: 35px 5%;
+    }
+}
