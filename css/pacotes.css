@@ -301,45 +301,186 @@
    RESPONSIVIDADE
 ============================== */
 
-@media (max-width: 1100px) {
+
+
+/* COMPUTADORES E ECRÃS GRANDES */
+@media (min-width: 1400px) {
+
+    .lista-pacotes {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+}
+
+/* PORTÁTEIS E TABLETS GRANDES */
+@media (max-width: 1200px) {
+
     .lista-pacotes {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     .filtros-pacotes {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
+
 }
 
-@media (max-width: 750px) {
+/* TABLETS */
+@media (max-width: 900px) {
+
     .lista-pacotes {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    .filtros-pacotes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 18px;
+    }
+
     .pacotes-hero {
-        padding: 55px 6%;
+        min-height: 280px;
+        padding: 55px 5%;
+    }
+
+    .pacotes-hero-content {
+        max-width: 600px;
+    }
+
+    .catalogo-pacotes {
+        padding: 40px 5%;
+    }
+
+}
+
+/* TELEMÓVEIS */
+@media (max-width: 600px) {
+
+    /* Cabeçalho */
+    .navbar {
+        height: auto;
+        min-height: 0;
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        width: 100%;
+    }
+
+    .navbar nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 0;
+    }
+
+    .navbar nav ul li a {
+        font-size: 13px;
+    }
+
+    .nav-side {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    /* Apresentação */
+    .pacotes-hero {
+        min-height: 260px;
+        padding: 40px 6%;
+        background-position: center;
+    }
+
+    .pacotes-hero h1 {
+        font-size: 28px;
+    }
+
+    .pacotes-hero p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .pacotes-etiqueta {
+        font-size: 13px;
+    }
+
+    /* Catálogo */
+    .catalogo-pacotes {
+        padding: 30px 5%;
     }
 
     .catalogo-header {
         flex-direction: column;
         align-items: flex-start;
+        gap: 12px;
     }
 
-    .filtros-pacotes {
-        grid-template-columns: repeat(2, 1fr);
+    .catalogo-header h2 {
+        font-size: 23px;
     }
+
+    .catalogo-header p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* Filtros */
+    .filtros-pacotes {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 16px;
+        gap: 14px;
+    }
+
+    .filtro-grupo input,
+    .filtro-grupo select {
+        font-size: 14px;
+    }
+
+    /* Pacotes */
+    .lista-pacotes {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .pacote-imagem {
+        height: 210px;
+    }
+
+    .pacote-conteudo {
+        padding: 15px;
+    }
+
+    .pacote-conteudo h3 {
+        font-size: 17px;
+    }
+
+    /* Rodapé */
+    .rodape-pacotes {
+        padding: 20px 15px;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
 }
 
-@media (max-width: 500px) {
-    .lista-pacotes {
-        grid-template-columns: 1fr;
+/* TELEMÓVEIS PEQUENOS */
+@media (max-width: 360px) {
+
+    .pacotes-hero h1 {
+        font-size: 24px;
+    }
+
+    .catalogo-header h2 {
+        font-size: 20px;
     }
 
     .filtros-pacotes {
-        grid-template-columns: 1fr;
+        padding: 12px;
     }
 
-    .catalogo-pacotes {
-        padding: 35px 5%;
+    .pacote-caracteristicas {
+        gap: 8px;
     }
+
 }

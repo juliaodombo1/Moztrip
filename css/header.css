@@ -236,3 +236,204 @@ nav a.active{
 .user-dropdown.active{
     display: block;
 }
+
+
+
+
+/* =====================================
+   CABEÇALHO RESPONSIVO - MOZTRIP
+===================================== */
+
+/* Evitar que o cabeçalho ultrapasse o ecrã */
+.navbar {
+    box-sizing: border-box;
+}
+
+.navbar nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar nav a {
+    text-decoration: none;
+}
+
+/* Botão hambúrguer */
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+/* TABLETS E PORTÁTEIS PEQUENOS */
+@media (max-width: 1100px) {
+
+    .navbar {
+        padding: 16px 3%;
+        gap: 15px;
+    }
+
+    .navbar nav ul {
+        gap: 16px;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+    .nav-side {
+        gap: 12px;
+    }
+
+}
+
+/* TABLETS */
+@media (max-width: 850px) {
+
+    .navbar {
+        padding: 15px 4%;
+        gap: 12px;
+    }
+
+    .logo-text h1 {
+        font-size: 20px;
+    }
+
+    .navbar nav ul {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .nav-side {
+        gap: 10px;
+    }
+
+}
+
+/* TELEMÓVEIS */
+@media (max-width: 700px) {
+
+    .navbar {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        padding: 14px 5%;
+        background: #011524;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .logo {
+        gap: 8px;
+    }
+
+    .logo-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    .logo-text h1 {
+        font-size: 20px;
+    }
+
+    .logo-sub {
+        font-size: 10px;
+    }
+
+    /* Botão hambúrguer */
+    .menu-toggle {
+        display: block;
+        order: 2;
+        margin-left: auto;
+    }
+
+    /* Menu inicialmente fechado */
+    .navbar nav {
+        display: none;
+        order: 4;
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    /* Menu aberto */
+    .navbar.menu-aberto nav {
+        display: block;
+    }
+
+    .navbar nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: 100%;
+    }
+
+    .navbar nav ul li {
+        width: 100%;
+    }
+
+    .navbar nav a {
+        display: block;
+        padding: 13px 5px;
+        font-size: 14px;
+        border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+
+    /* Opções laterais */
+    .nav-side {
+        order: 3;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .lang-select,
+    .fav-link,
+    .login-link {
+        font-size: 12px;
+    }
+
+    .register-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    /* Menu do utilizador */
+    .user-dropdown {
+        right: 0;
+        max-width: 85vw;
+    }
+
+}
+
+/* TELEMÓVEIS PEQUENOS */
+@media (max-width: 380px) {
+
+    .navbar {
+        padding: 12px 4%;
+    }
+
+    .logo-text h1 {
+        font-size: 18px;
+    }
+
+    .logo-sub {
+        font-size: 9px;
+    }
+
+    .nav-side {
+        gap: 8px;
+    }
+
+    .register-btn {
+        padding: 7px 9px;
+    }
+
+}
