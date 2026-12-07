@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MozTrip - Restaurantes</title>
+
+    <link rel="stylesheet" href="../css/catalogos.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="../js/catalogos.js" defer></script>
+</head>
+
+<body data-catalogo="restaurantes">
+
+    <header class="catalogo-navbar">
+        <a href="../index.html" class="catalogo-logo">
+            <i class="fa-solid fa-location-dot"></i>
+            Moz<span>Trip</span>
+        </a>
+
+        <a href="../index.html" class="voltar-inicio">
+            <i class="fa-solid fa-arrow-left"></i>
+            Voltar ao início
+        </a>
+    </header>
+
+    <section class="catalogo-hero">
+        <div class="hero-conteudo">
+            <span class="hero-etiqueta">GASTRONOMIA MOÇAMBICANA</span>
+
+            <h1>Sabores de Moçambique</h1>
+
+            <p>
+                Descubra restaurantes, conheça a gastronomia local
+                e encontre lugares especiais para desfrutar de uma
+                boa refeição durante a sua viagem.
+            </p>
+        </div>
+    </section>
+
+    <main class="catalogo-secao">
+
+        <div class="catalogo-cabecalho">
+            <div>
+                <h2>Explore os restaurantes</h2>
+                <p>Encontre espaços gastronómicos em diferentes províncias.</p>
+            </div>
+
+            <span class="contador-resultados" id="contadorResultados">
+                0 resultados
+            </span>
+        </div>
+
+        <section class="catalogo-filtros">
+
+            <div class="filtro-grupo">
+                <label for="pesquisaCatalogo">Pesquisar restaurante</label>
+                <input
+                    type="search"
+                    id="pesquisaCatalogo"
+                    class="filtro-campo"
+                    placeholder="Nome do restaurante ou localização..."
+                >
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtroLocalizacao">Localização</label>
+                <select id="filtroLocalizacao" class="filtro-campo">
+                    <option value="">Todas as localizações</option>
+                </select>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtroCategoria">Tipo de cozinha</label>
+                <select id="filtroCategoria" class="filtro-campo">
+                    <option value="">Todas as categorias</option>
+                </select>
+            </div>
+
+        </section>
+
+        <section class="lista-catalogo" id="listaCatalogo">
+            <!-- Os restaurantes serão carregados pelo JavaScript -->
+        </section>
+
+    </main>
+
+    <footer class="catalogo-footer">
+        <p>
+            © 2026 <span>MozTrip</span> — Descubra Moçambique.
+            Todos os direitos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>

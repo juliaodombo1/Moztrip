@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Passeios Turísticos | MozTrip</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/passeios.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="../js/passeios.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="../index.html" class="logo">
+            <i class="fa-solid fa-location-dot logo-icon"></i>
+
+            <div class="logo-text">
+                <h1>Moz<span>Trip</span></h1>
+                <span class="logo-sub">Descubra Moçambique</span>
+            </div>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="hoteis.html">Hotéis</a></li>
+                <li><a href="experiencias.html">Experiências</a></li>
+                <li><a href="passeios.html" class="active">Passeios</a></li>
+                <li><a href="restaurantes.html">Restaurantes</a></li>
+                <li><a href="actividades.html">Actividades</a></li>
+                <li><a href="pacotes.html">Pacotes</a></li>
+                <li><a href="aluguer-viaturas.html">Aluguer de Viaturas</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-side">
+            <div class="lang-select">
+                <img src="../imagens/Bandeira/BandeiraMocambique.png"
+                     alt="Moçambique" class="flag">
+                <span>MZN</span>
+            </div>
+
+            <a href="../index.html" class="voltar-inicio">
+                <i class="fa-solid fa-house"></i> Início
+            </a>
+        </div>
+
+    </header>
+
+    <section class="passeios-hero">
+
+        <div class="passeios-hero-content">
+
+            <span class="passeios-etiqueta">
+                <i class="fa-solid fa-route"></i>
+                Explore Moçambique
+            </span>
+
+            <h1>Descubra passeios incríveis em Moçambique</h1>
+
+            <p>
+                Encontre passeios guiados, excursões e visitas a lugares
+                especiais. Escolha a experiência ideal para a sua viagem.
+            </p>
+
+        </div>
+
+    </section>
+
+    <main class="catalogo-passeios">
+
+        <div class="catalogo-header">
+            <div>
+                <h2>Passeios disponíveis</h2>
+                <p>Explore as opções de passeios publicadas na plataforma.</p>
+            </div>
+
+            <span id="contadorPasseios">0 passeios encontrados</span>
+        </div>
+
+        <section class="filtros-passeios">
+
+            <div class="filtro-grupo">
+                <label for="pesquisaPasseio">Pesquisar</label>
+
+                <div class="filtro-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search" id="pesquisaPasseio"
+                           placeholder="Nome do passeio ou localização">
+                </div>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtroProvincia">Província</label>
+
+                <select id="filtroProvincia">
+                    <option value="">Todas as províncias</option>
+                    <option>Maputo</option>
+                    <option>Gaza</option>
+                    <option>Inhambane</option>
+                    <option>Sofala</option>
+                    <option>Manica</option>
+                    <option>Tete</option>
+                    <option>Zambézia</option>
+                    <option>Nampula</option>
+                    <option>Cabo Delgado</option>
+                    <option>Niassa</option>
+                </select>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtroTipoPasseio">Tipo de passeio</label>
+
+                <select id="filtroTipoPasseio">
+                    <option value="">Todos os tipos</option>
+                    <option>Praia</option>
+                    <option>Natureza</option>
+                    <option>Cultural</option>
+                    <option>Histórico</option>
+                    <option>Aventura</option>
+                    <option>Urbano</option>
+                </select>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtroPrecoPasseio">Preço máximo</label>
+
+                <select id="filtroPrecoPasseio">
+                    <option value="">Qualquer preço</option>
+                    <option value="1000">Até 1.000 MT</option>
+                    <option value="3000">Até 3.000 MT</option>
+                    <option value="5000">Até 5.000 MT</option>
+                    <option value="10000">Até 10.000 MT</option>
+                </select>
+            </div>
+
+        </section>
+
+        <section id="listaPasseios" class="lista-passeios">
+            <!-- Passeios carregados pelo JavaScript -->
+        </section>
+
+        <div id="semPasseios" class="sem-passeios" hidden>
+            <i class="fa-solid fa-route"></i>
+            <h3>Nenhum passeio encontrado</h3>
+            <p>
+                Não encontrámos passeios com os critérios seleccionados.
+                Tenta alterar os filtros.
+            </p>
+        </div>
+
+    </main>
+
+    <footer class="rodape-passeios">
+        <p>
+            © 2026 MozTrip - Descubra Moçambique.
+            Todos os direitos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>

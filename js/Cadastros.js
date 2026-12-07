@@ -117,82 +117,210 @@ document.addEventListener("DOMContentLoaded", function () {
         // GUIA TURÍSTICO
         // ==========================
 
-        else if (tipo === "guia") {
+       
+else if (tipo === "guia") {
 
-            camposCadastro.innerHTML = `
+    const provincias = [
+        "Cabo Delgado",
+        "Gaza",
+        "Inhambane",
+        "Manica",
+        "Maputo",
+        "Cidade de Maputo",
+        "Nampula",
+        "Niassa",
+        "Sofala",
+        "Tete",
+        "Zambézia"
+    ];
 
-                <div class="form-group">
+    const categorias = [
+        "Cultural",
+        "Aventura",
+        "Safári e Vida Selvagem",
+        "Praia e Mar",
+        "Ecoturismo",
+        "Histórico",
+        "Religioso",
+        "Gastronómico",
+        "Rural e Comunitário",
+        "Urbano",
+        "Fotográfico",
+        "Polivalente"
+    ];
 
-                    <label for="nome">
-                        Nome completo
+    const idiomas = [
+        "Português",
+        "Inglês",
+        "Francês",
+        "Espanhol",
+        "Alemão",
+        "Italiano",
+        "Chinês",
+        "Changana",
+        "Emakhuwa",
+        "Cisena",
+        "Xichope",
+        "Outros"
+    ];
+
+    camposCadastro.innerHTML = `
+
+        <h3 class="cadastro-subtitulo">
+            <i class="fa-solid fa-user"></i>
+            Dados profissionais
+        </h3>
+
+        <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <div class="input-icon">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="nome" name="nome"
+                    placeholder="Digite o seu nome completo" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="numeroGuia">Número de identificação profissional</label>
+            <div class="input-icon">
+                <i class="fa-solid fa-id-card"></i>
+                <input type="text" id="numeroGuia" name="numeroGuia"
+                    placeholder="Número de identificação ou licença">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="fotografiaGuia">Fotografia de perfil</label>
+            <input type="file" id="fotografiaGuia"
+                name="fotografiaGuia" accept="image/*">
+            <small>Escolha uma fotografia nítida. Máximo de 2 MB.</small>
+        </div>
+
+        <div class="form-group">
+            <label for="provincia">Província onde trabalha</label>
+            <div class="input-icon">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <select id="provincia" name="provincia" required>
+                    <option value="">Seleccione a província</option>
+                    ${provincias.map(p =>
+                        `<option value="${p}">${p}</option>`
+                    ).join("")}
+                </select>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="cidade">Cidade ou distrito</label>
+            <div class="input-icon">
+                <i class="fa-solid fa-location-dot"></i>
+                <input type="text" id="cidade" name="cidade"
+                    placeholder="Ex.: Vilankulo" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="biografia">Apresentação profissional</label>
+            <textarea id="biografia" name="biografia"
+                rows="4"
+                placeholder="Fale sobre si, a sua experiência e os serviços que oferece..."
+                required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="experienciaAnos">Anos de experiência</label>
+            <div class="input-icon">
+                <i class="fa-solid fa-calendar-check"></i>
+                <input type="number" id="experienciaAnos"
+                    name="experienciaAnos" min="0" max="60"
+                    placeholder="Ex.: 5" required>
+            </div>
+        </div>
+
+        <h3 class="cadastro-subtitulo">
+            <i class="fa-solid fa-compass"></i>
+            Especialidades turísticas
+        </h3>
+
+        <div class="form-group">
+            <label>Seleccione as categorias em que trabalha</label>
+
+            <div class="opcoes-multiplas">
+                ${categorias.map((categoria, i) => `
+                    <label class="opcao-checkbox">
+                        <input type="checkbox"
+                            name="categoriasGuia"
+                            value="${categoria}">
+                        <span>${categoria}</span>
                     </label>
+                `).join("")}
+            </div>
+        </div>
 
-                    <div class="input-icon">
+        <h3 class="cadastro-subtitulo">
+            <i class="fa-solid fa-language"></i>
+            Idiomas
+        </h3>
 
-                        <i class="fa-solid fa-user"></i>
+        <div class="form-group">
+            <label>Seleccione os idiomas que domina</label>
 
-                        <input
-                            type="text"
-                            id="nome"
-                            name="nome"
-                            placeholder="Nome completo"
-                            required
-                        >
-
-                    </div>
-
-                </div>
-
-
-                <div class="form-group">
-
-                    <label for="numeroGuia">
-                        Número de identificação profissional
+            <div class="opcoes-multiplas">
+                ${idiomas.map(idioma => `
+                    <label class="opcao-checkbox">
+                        <input type="checkbox"
+                            name="idiomasGuia"
+                            value="${idioma}">
+                        <span>${idioma}</span>
                     </label>
+                `).join("")}
+            </div>
+        </div>
 
-                    <div class="input-icon">
+        <h3 class="cadastro-subtitulo">
+            <i class="fa-solid fa-briefcase"></i>
+            Serviços e experiência
+        </h3>
 
-                        <i class="fa-solid fa-id-card"></i>
+        <div class="form-group">
+            <label for="formacaoCertificacoes">
+                Formação e certificações
+            </label>
+            <textarea id="formacaoCertificacoes"
+                name="formacaoCertificacoes"
+                rows="3"
+                placeholder="Indique a sua formação, cursos ou certificações (opcional)"></textarea>
+        </div>
 
-                        <input
-                            type="text"
-                            id="numeroGuia"
-                            name="numeroGuia"
-                            placeholder="Número profissional"
-                            required
-                        >
+        <div class="form-group">
+            <label for="destinos">Destinos onde trabalha</label>
+            <textarea id="destinos" name="destinos"
+                rows="3"
+                placeholder="Ex.: Praia do Tofo, Parque Nacional do Limpopo..."
+                required></textarea>
+        </div>
 
-                    </div>
+        <div class="form-group">
+            <label for="modeloPreco">Tipo de tarifa</label>
+            <select id="modeloPreco" name="modeloPreco">
+                <option value="">Seleccione (opcional)</option>
+                <option value="Por pessoa">Por pessoa</option>
+                <option value="Por grupo">Por grupo</option>
+                <option value="Por dia">Por dia</option>
+                <option value="A combinar">A combinar</option>
+            </select>
+        </div>
 
-                </div>
+        <div class="form-group">
+            <label for="preco">Preço indicativo (MZN)</label>
+            <div class="input-icon">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <input type="number" id="preco" name="preco"
+                    min="0" placeholder="Ex.: 1500">
+            </div>
+        </div>
 
-
-                <div class="form-group">
-
-                    <label for="provincia">
-                        Província onde trabalha
-                    </label>
-
-                    <div class="input-icon">
-
-                        <i class="fa-solid fa-location-dot"></i>
-
-                        <input
-                            type="text"
-                            id="provincia"
-                            name="provincia"
-                            placeholder="Ex.: Maputo"
-                            required
-                        >
-
-                    </div>
-
-                </div>
-
-            `;
-
-        }
-
+    `;
+}
 
         // ==========================
         // RENT-A-CAR
@@ -696,85 +824,254 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
     // Cadastro
-cadastroForm.addEventListener("submit",function(event){
-  event.preventDefault();
 
-  const tipo = tipoUsuario.value;
+function converterImagem(file) {
+    return new Promise((resolve, reject) => {
 
-  const email = document.getElementById("email").value;
-  const telefone = document.getElementById("telefone").value;
-  const senha = document.getElementById("senha").value;
-  const confirmarSenha = document.getElementById("confirmarSenha").value;
-  
-  if (senha!==confirmarSenha){
-    alert ("As senhas nao coincidem.");
-    return;
-  }
+        if (!file) {
+            resolve("");
+            return;
+        }
 
-  let utilizadores = JSON.parse(
-    localStorage.getItem("utilizadores")
-  ) || [];
+        if (!file.type.startsWith("image/")) {
+            reject(new Error("Seleccione um ficheiro de imagem válido."));
+            return;
+        }
 
-  const utilizadoresExiste = utilizadores.find(
-    u=> u.email=== email
-  );
+        if (file.size > 2 * 1024 * 1024) {
+            reject(new Error("A fotografia não pode ultrapassar 2 MB."));
+            return;
+        }
 
-if (utilizadoresExiste){
-  alert("Este email ja esta registado.");
-  return;
+        const leitor = new FileReader();
 
+        leitor.onload = function () {
+
+            const imagem = new Image();
+
+            imagem.onload = function () {
+
+                const canvas = document.createElement("canvas");
+
+                const tamanhoMaximo = 600;
+
+                let largura = imagem.width;
+                let altura = imagem.height;
+
+                if (largura > altura && largura > tamanhoMaximo) {
+                    altura *= tamanhoMaximo / largura;
+                    largura = tamanhoMaximo;
+                } else if (altura > tamanhoMaximo) {
+                    largura *= tamanhoMaximo / altura;
+                    altura = tamanhoMaximo;
+                }
+
+                canvas.width = largura;
+                canvas.height = altura;
+
+                const contexto = canvas.getContext("2d");
+
+                contexto.drawImage(imagem, 0, 0, largura, altura);
+
+                resolve(canvas.toDataURL("image/jpeg", 0.75));
+            };
+
+            imagem.onerror = () => reject(
+                new Error("Não foi possível processar a fotografia.")
+            );
+
+            imagem.src = leitor.result;
+        };
+
+        leitor.onerror = () => reject(
+            new Error("Erro ao carregar a fotografia.")
+        );
+
+        leitor.readAsDataURL(file);
+    });
 }
-/*usuarios definicao*/
-
-let nome = "";
-
-if (document.getElementById("nome")) {
-  nome = document.getElementById("nome").value;
-}
-else if (document.getElementById("nomeEmpresa")) {
-  nome = document.getElementById("nomeEmpresa").value;
-}
-else if (document.getElementById("nomeHotel")) {
-  nome = document.getElementById("nomeHotel").value;
-}
-else if (document.getElementById("nomeInstancia")) {
-  nome = document.getElementById("nomeInstancia").value;
-}
-else if (document.getElementById("nomeAgencia")) {
-  nome = document.getElementById("nomeAgencia").value;
-}
-else if (document.getElementById("nomeRestaurante")) {
-  nome = document.getElementById("nomeRestaurante").value;
-}
 
 
-const localizacao = document.getElementById("localizacao")?.value.trim() || "";
-const nuit = document.getElementById("nuit")?.value.trim() || "";
+// Cadastro
+cadastroForm.addEventListener("submit", async function(event) {
 
-const novoUtilizador = {
-    nome: nome,
-    tipo: tipo,
-    email: email,
-    telefone: telefone,
-    localizacao: localizacao,
-    nuit: nuit,
-    senha: senha
-};
+    event.preventDefault();
 
+    const tipo = tipoUsuario.value;
 
-utilizadores.push(novoUtilizador);
+    const email = document.getElementById("email").value.trim();
+    const telefone = document.getElementById("telefone").value.trim();
+    const senha = document.getElementById("senha").value;
+    const confirmarSenha = document.getElementById("confirmarSenha").value;
 
-localStorage.setItem("utilizadores",
-  JSON.stringify(utilizadores)
-);
+    if (senha !== confirmarSenha) {
+        alert("As senhas não coincidem.");
+        return;
+    }
 
-alert("Conta Criada com Sucesso!");
+    let utilizadores = [];
 
-cadastroForm.reset();
+    try {
+        utilizadores = JSON.parse(
+            localStorage.getItem("utilizadores") || "[]"
+        );
 
-camposCadastro.innerHTML ="";
+        if (!Array.isArray(utilizadores)) {
+            utilizadores = [];
+        }
 
-registarModal.classList.remove("active");
+    } catch (erro) {
+        alert("Não foi possível consultar os utilizadores registados.");
+        return;
+    }
 
+    const utilizadoresExiste = utilizadores.find(
+        u => String(u.email).toLowerCase() === email.toLowerCase()
+    );
+
+    if (utilizadoresExiste) {
+        alert("Este email já está registado.");
+        return;
+    }
+
+    // Identificar o nome do utilizador
+    let nome = "";
+
+    if (document.getElementById("nome")) {
+        nome = document.getElementById("nome").value.trim();
+    }
+    else if (document.getElementById("nomeEmpresa")) {
+        nome = document.getElementById("nomeEmpresa").value.trim();
+    }
+    else if (document.getElementById("nomeHotel")) {
+        nome = document.getElementById("nomeHotel").value.trim();
+    }
+    else if (document.getElementById("nomeInstancia")) {
+        nome = document.getElementById("nomeInstancia").value.trim();
+    }
+    else if (document.getElementById("nomeAgencia")) {
+        nome = document.getElementById("nomeAgencia").value.trim();
+    }
+    else if (document.getElementById("nomeRestaurante")) {
+        nome = document.getElementById("nomeRestaurante").value.trim();
+    }
+
+    const provincia =
+        document.getElementById("provincia")?.value.trim() || "";
+
+    const localizacao = provincia ||
+        document.getElementById("localizacao")?.value.trim() || "";
+
+    const numeroGuia =
+        document.getElementById("numeroGuia")?.value.trim() || "";
+
+    const nuit =
+        document.getElementById("nuit")?.value.trim() || "";
+
+    // Objecto base para todos os utilizadores
+    const novoUtilizador = {
+        nome: nome,
+        tipo: tipo,
+        email: email,
+        telefone: telefone,
+        localizacao: localizacao,
+        numeroGuia: numeroGuia,
+        nuit: nuit,
+        senha: senha
+    };
+
+    // Dados específicos do guia turístico
+    if (tipo === "guia") {
+
+        const categorias = [
+            ...document.querySelectorAll(
+                'input[name="categoriasGuia"]:checked'
+            )
+        ].map(campo => campo.value);
+
+        const idiomas = [
+            ...document.querySelectorAll(
+                'input[name="idiomasGuia"]:checked'
+            )
+        ].map(campo => campo.value);
+
+        if (categorias.length === 0) {
+            alert("Seleccione pelo menos uma categoria turística.");
+            return;
+        }
+
+        if (idiomas.length === 0) {
+            alert("Seleccione pelo menos um idioma.");
+            return;
+        }
+
+        try {
+
+            const ficheiroFotografia =
+                document.getElementById("fotografiaGuia").files[0];
+
+            const fotografia = await converterImagem(ficheiroFotografia);
+
+            novoUtilizador.provincia = provincia;
+
+            novoUtilizador.cidade =
+                document.getElementById("cidade").value.trim();
+
+            novoUtilizador.biografia =
+                document.getElementById("biografia").value.trim();
+
+            novoUtilizador.descricao = novoUtilizador.biografia;
+
+            novoUtilizador.experienciaAnos =
+                Number(document.getElementById("experienciaAnos").value);
+
+            novoUtilizador.categoria = categorias;
+            novoUtilizador.idiomas = idiomas;
+
+            novoUtilizador.formacaoCertificacoes =
+                document.getElementById("formacaoCertificacoes").value.trim();
+
+            novoUtilizador.destinos =
+                document.getElementById("destinos").value.trim();
+
+            novoUtilizador.modeloPreco =
+                document.getElementById("modeloPreco").value;
+
+            novoUtilizador.preco =
+                document.getElementById("preco").value;
+
+            novoUtilizador.fotografia = fotografia;
+
+        } catch (erro) {
+            alert(erro.message);
+            return;
+        }
+    }
+
+    utilizadores.push(novoUtilizador);
+
+    try {
+
+        localStorage.setItem(
+            "utilizadores",
+            JSON.stringify(utilizadores)
+        );
+
+        alert("Conta criada com sucesso!");
+
+        cadastroForm.reset();
+        camposCadastro.innerHTML = "";
+
+        registarModal.classList.remove("active");
+        document.body.classList.remove("modal-aberto");
+
+    } catch (erro) {
+
+        alert(
+            "Não foi possível guardar a conta. O armazenamento do navegador pode estar cheio. Experimente utilizar uma fotografia menor."
+        );
+
+        console.error("Erro ao guardar utilizador:", erro);
+    }
 
 });

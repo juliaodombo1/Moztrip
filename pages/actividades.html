@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Actividades Turísticas | MozTrip</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/actividades.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="../js/actividades.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="../index.html" class="logo">
+            <i class="fa-solid fa-location-dot logo-icon"></i>
+
+            <div class="logo-text">
+                <h1>Moz<span>Trip</span></h1>
+                <span class="logo-sub">Descubra Moçambique</span>
+            </div>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="hoteis.html">Hotéis</a></li>
+                <li><a href="experiencias.html">Experiências</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="restaurantes.html">Restaurantes</a></li>
+                <li><a href="actividades.html" class="active">Actividades</a></li>
+                <li><a href="pacotes.html">Pacotes</a></li>
+                <li><a href="aluguer-viaturas.html">Aluguer de Viaturas</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-side">
+            <div class="lang-select">
+                <img src="../imagens/Bandeira/BandeiraMocambique.png"
+                     alt="Moçambique" class="flag">
+                <span>MZN</span>
+            </div>
+
+            <a href="../index.html" class="voltar-inicio">
+                <i class="fa-solid fa-house"></i> Início
+            </a>
+        </div>
+
+    </header>
+
+    <section class="actividades-hero">
+
+        <div class="actividades-hero-content">
+
+            <span class="actividades-etiqueta">
+                <i class="fa-solid fa-person-hiking"></i>
+                Viva novas experiências
+            </span>
+
+            <h1>Encontre actividades para tornar a sua viagem especial</h1>
+
+            <p>
+                Descubra actividades de aventura, lazer, cultura e contacto
+                com a natureza em diferentes destinos de Moçambique.
+            </p>
+
+        </div>
+
+    </section>
+
+    <main class="catalogo-actividades">
+
+        <div class="catalogo-header">
+            <div>
+                <h2>Actividades disponíveis</h2>
+                <p>
+                    Escolha uma actividade e prepare-se para viver
+                    novas experiências.
+                </p>
+            </div>
+
+            <span id="contadorActividades">
+                0 actividades encontradas
+            </span>
+        </div>
+
+        <section class="filtros-actividades">
+
+            <div class="filtro-grupo">
+                <label for="pesquisaActividade">Pesquisar</label>
+
+                <div class="filtro-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search" id="pesquisaActividade"
+                           placeholder="Nome ou localização">
+                </div>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtroProvincia">Província</label>
+
+                <select id="filtroProvincia">
+                    <option value="">Todas as províncias</option>
+                    <option>Maputo</option>
+                    <option>Gaza</option>
+                    <option>Inhambane</option>
+                    <option>Sofala</option>
+                    <option>Manica</option>
+                    <option>Tete</option>
+                    <option>Zambézia</option>
+                    <option>Nampula</option>
+                    <option>Cabo Delgado</option>
+                    <option>Niassa</option>
+                </select>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtroCategoriaActividade">Categoria</label>
+
+                <select id="filtroCategoriaActividade">
+                    <option value="">Todas as categorias</option>
+                    <option>Aventura</option>
+                    <option>Desporto</option>
+                    <option>Praia e mar</option>
+                    <option>Cultura</option>
+                    <option>Natureza</option>
+                    <option>Lazer</option>
+                </select>
+            </div>
+
+            <div class="filtro-grupo">
+                <label for="filtroPrecoActividade">Preço máximo</label>
+
+                <select id="filtroPrecoActividade">
+                    <option value="">Qualquer preço</option>
+                    <option value="1000">Até 1.000 MT</option>
+                    <option value="3000">Até 3.000 MT</option>
+                    <option value="5000">Até 5.000 MT</option>
+                    <option value="10000">Até 10.000 MT</option>
+                </select>
+            </div>
+
+        </section>
+
+        <section id="listaActividades" class="lista-actividades">
+            <!-- Actividades carregadas pelo JavaScript -->
+        </section>
+
+        <div id="semActividades" class="sem-actividades" hidden>
+            <i class="fa-solid fa-person-hiking"></i>
+            <h3>Nenhuma actividade encontrada</h3>
+            <p>
+                Não encontrámos actividades com os critérios seleccionados.
+                Tenta alterar os filtros.
+            </p>
+        </div>
+
+    </main>
+
+    <footer class="rodape-actividades">
+        <p>
+            © 2026 MozTrip - Descubra Moçambique.
+            Todos os direitos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>

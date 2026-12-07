@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MozTrip - Guias Turísticos</title>
+
+    <link rel="stylesheet" href="../css/catalogos.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="../js/catalogos.js" defer></script>
+</head>
+
+<body data-catalogo="guias">
+
+    <header class="catalogo-navbar">
+        <a href="../index.html" class="catalogo-logo">
+            <i class="fa-solid fa-location-dot"></i>
+            Moz<span>Trip</span>
+        </a>
+
+        <a href="../index.html" class="voltar-inicio">
+            <i class="fa-solid fa-arrow-left"></i>
+            Voltar ao início
+        </a>
+    </header>
+
+    <section class="catalogo-hero">
+        <div class="hero-conteudo">
+            <span class="hero-etiqueta">EXPLORE COM QUEM CONHECE</span>
+
+            <h1>Conheça os Guias Turísticos</h1>
+
+            <p>
+                Descubra os destinos de Moçambique acompanhado por
+                profissionais locais. Encontre guias turísticos,
+                conheça os seus serviços e prepare a sua próxima aventura.
+            </p>
+        </div>
+    </section>
+
+    <main class="catalogo-secao">
+
+        <div class="catalogo-cabecalho">
+            <div>
+                <h2>Encontre o seu guia turístico</h2>
+                <p>Explore os profissionais disponíveis para acompanhar a sua viagem.</p>
+            </div>
+
+            <span class="contador-resultados" id="contadorResultados">
+                0 resultados
+            </span>
+        </div>
+
+        <section class="catalogo-filtros">
+
+            <div class="filtro-grupo">
+                <label for="pesquisaCatalogo">Pesquisar guia</label>
+                <input
+                    type="search"
+                    id="pesquisaCatalogo"
+                    class="filtro-campo"
+                    placeholder="Nome do guia ou destino..."
+                >
+            </div>
+
+           
+<div class="filtro-grupo">
+    <label for="filtroLocalizacao">Província</label>
+
+    <select id="filtroLocalizacao" class="filtro-campo">
+        <option value="">Todas as províncias</option>
+        <option value="Cabo Delgado">Cabo Delgado</option>
+        <option value="Gaza">Gaza</option>
+        <option value="Inhambane">Inhambane</option>
+        <option value="Manica">Manica</option>
+        <option value="Maputo">Maputo</option>
+        <option value="Cidade de Maputo">Cidade de Maputo</option>
+        <option value="Nampula">Nampula</option>
+        <option value="Niassa">Niassa</option>
+        <option value="Sofala">Sofala</option>
+        <option value="Tete">Tete</option>
+        <option value="Zambézia">Zambézia</option>
+    </select>
+</div>
+
+
+            <div class="filtro-grupo">
+                <label for="filtroCategoria">Especialidade</label>
+                <select id="filtroCategoria" class="filtro-campo">
+                    <option value="">Todas as especialidades</option>
+                </select>
+            </div>
+
+        </section>
+
+        <section class="lista-catalogo" id="listaCatalogo">
+            <!-- Os guias serão carregados pelo JavaScript -->
+        </section>
+
+    </main>
+
+    <footer class="catalogo-footer">
+        <p>
+            © 2026 <span>MozTrip</span> — Descubra Moçambique.
+            Todos os direitos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>
